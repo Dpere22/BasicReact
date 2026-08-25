@@ -1,0 +1,17 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Diego Perez", email = "142926404+Dpere22@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.141.1",
+]
+
+# This project is an app we run, not a library we install, so tell uv not to
+# try to build and install it into the venv on every `uv run`.
+[tool.uv]
+package = false
